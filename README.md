@@ -40,3 +40,7 @@ python main.py --models bert --optimized-config path/to/config.json
 - `models/efn/` — EFN-family model definitions
 - `runners/` — backend-specific training and result-writing code
 - `utils.py` — shared preprocessing and cross-validation split helpers
+
+## About me
+
+Hi, I'm **Orhan Ugur** ([@orhanGH](https://github.com/orhanGH)). This repository is part of my work in machine learning, physics, data processing, and software development.
